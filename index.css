@@ -476,5 +476,38 @@ justify-content: space-around;
         font-size: 16px;
     }
 }
+@media screen and (max-width: 768px) {
+
+    /* BLOCS LIVRES (j1 + j2) */
+    .o1{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .j1, .j2{
+        width: 95%;
+        flex-direction: column;
+        transform: none;
+    }
+
+    /* réduire un peu la taille */
+    .im2{
+        width: 90%;
+        height: auto;
+    }
+
+    .g1{
+        font-size: 18px;
+    }
+
+    .g2{
+        font-size: 16px;
+    }
+
+    .pr3{
+        font-size: 16px;
+    }
+}
 
  
